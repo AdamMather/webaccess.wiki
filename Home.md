@@ -9,6 +9,21 @@ The purpose of this document is to provide coding examples of the spectrum of HT
 
 # Coding Examples
 
+## Inline form validation
+
+(Google Chrome [Version 63.0.3239.132 (Official Build) (64-bit)])
+```html
+   <fieldset class="form-group">
+      <label for="firstName">First Name</label>
+      <input type="text" class="form-control" id="firstName" minlength="3" maxlength="30" placeholder="Please enter the first name"
+        name="firstName" [(ngModel)]="record.firstName" #firstName="ngModel" required>
+      <div *ngIf="firstName.errors && (firstName.dirty || firstName.touched)" class="alert alert-danger">
+        <div [hidden]="!firstName.errors.required" role="alert">The contact first name is required!</div>
+        <div [hidden]="!firstName.errors.minlength" role="alert">The contact first name must be at least 3 characters long.</div>
+        <div [hidden]="!firstName.errors.maxlength" role="alert">The contact first name cannot be more than 30 characters long.</div>
+      </div>
+    </fieldset>
+
 ## Combo Box
 ```html
   <select size="1" id="bird-selector" aria-controls="bird-info">
