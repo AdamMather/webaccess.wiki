@@ -23,7 +23,7 @@ The purpose of this document is to provide coding examples of the spectrum of HT
         <div [hidden]="!firstName.errors.maxlength" role="alert">The contact first name cannot be more than 30 characters long.</div>
       </div>
     </fieldset>
-
+```
 ## Combo Box
 ```html
   <select size="1" id="bird-selector" aria-controls="bird-info">
