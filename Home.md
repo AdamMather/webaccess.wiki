@@ -11,7 +11,11 @@ The purpose of this document is to provide coding examples of the spectrum of HT
 
 ## Inline form validation
 
-(Google Chrome [Version 63.0.3239.132 (Official Build) (64-bit)])
+This is an extract of an angular form which scaffolds an input text element. The code has previously been tested on Google Chrome [Version 63.0.3239.132 (Official Build) (64-bit)] using JAWS 2018 Edition.
+
+In order to fully replicate this functionality the form will need to be backed by a model. For the full project, please refer to the repository.
+
+
 ```html
    <fieldset class="form-group">
       <label for="firstName">First Name</label>
