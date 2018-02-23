@@ -7,6 +7,11 @@
 # Introduction
 The purpose of this document is to provide coding examples of the spectrum of HTML5 components that can be used in conjunction with the accessibility team to create a library of components that have passed the accessibility criteria as defined by [WCAG 2.0 and the AT testing tool documentation](https://atos365-my.sharepoint.com/:f:/r/personal/oliver_barnes_atos_net/Documents/Accessibility%20Leeds%20Team%20Testing%20Reports/Templates?csf=1&e=uzdWbb).
 
+The functionality of all coding samples been subjected to testing on the following browsers with JAWS 2018.
+
+Google Chrome [Version 63.0.3239.132 (Official Build) (64-bit)]
+Internet Explorer 11 [Version 11.0.9600.18920] 
+
 # Forms
 
 ## Validation techniques
