@@ -2,19 +2,16 @@
 
 **[Introduction](#introduction)**
 
-**[Coding Examples](#coding-examples)**
+**[Forms](#forms)**
 
 # Introduction
 The purpose of this document is to provide coding examples of the spectrum of HTML5 components that can be used in conjunction with the accessibility team to create a library of components that have passed the accessibility criteria as defined by [WCAG 2.0 and the AT testing tool documentation](https://atos365-my.sharepoint.com/:f:/r/personal/oliver_barnes_atos_net/Documents/Accessibility%20Leeds%20Team%20Testing%20Reports/Templates?csf=1&e=uzdWbb).
 
-# Coding Examples
+# Forms
 
-## Inline form validation
+## Validation techniques
 
-This is an extract of an angular form which scaffolds an input text element. The code has previously been tested on Google Chrome [Version 63.0.3239.132 (Official Build) (64-bit)] using JAWS 2018 Edition.
-
-In order to fully replicate this functionality the form will need to be backed by a model. For the full project, please refer to the repository.
-
+The following code extraction is an example of how in-line form validation is implemented in Angular 2 / 4.
 
 ```html
    <fieldset class="form-group">
@@ -28,6 +25,42 @@ In order to fully replicate this functionality the form will need to be backed b
       </div>
     </fieldset>
 ```
+
+This in-line implementation of form validation favours the user experience of a sighted user since there is an instant visual alert to the screen, informing the user that the input field in focus is invalid.
+As a sighted user, they can react to the message instantaneously and correct accordingly.
+
+Although a comparable solution can be implemented for screen readers using the ARIA semantic framework, there are functional discrepancies in performance between IE and Chrome, with Chrome being the more accurate performer.
+Testing the above code extract using Chrome with JAWS 2018, the alert messages are audio-translated in the same manner as they are alerted to the screen.
+However, testing the same code extract in IE yielded an unsatisfactory experience as the alert messages failed to be audio-translated and as such the user reliant upon a screen-reader would not be able to complete the form.  
+
+Taking this usability account into consideration, the alternative implementation would be to generate the error messages at the bottom of the form just before the submit button.
+
+A code extract is as follows:-
+
+```html
+      <div *ngIf="firstName.errors && (firstName.dirty || firstName.touched)">
+        <div [hidden]="!firstName.errors.required" role="alert">
+          <a (click)="getFocus('firstName')">The contact first name is required!</a>
+        </div>
+        <div [hidden]="!firstName.errors.minlength" role="alert">
+          <a (click)="getFocus('firstName')">The contact first name must be at least 3 characters long.</a>
+        </div>
+        <div [hidden]="!firstName.errors.maxlength" role="alert">
+          <a (click)="getFocus('firstName')">The contact first name cannot be more than 30 characters long.</a>
+        </div>
+      </div>
+```
+
+This code extract would need to be duplicated for each form element and the error handling messages changed according to purpose.
+Finally, the completed routine would need to be nested inside the following tag handler and to manage the appropriate render to the screen. 
+
+```html
+     <div *ngIf="!newForm.form.pristine && !newForm.form.valid" class="alert alert-danger">
+     
+     		...
+     </div>
+```
+
 ## Combo Box
 ```html
   <select size="1" id="bird-selector" aria-controls="bird-info">
