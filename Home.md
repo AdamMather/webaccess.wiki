@@ -11,7 +11,7 @@ The purpose of this document is to provide coding examples of the spectrum of HT
 
 ## Validation techniques
 
-The following code extraction is an example of how in-line form validation is implemented in Angular 2 / 4.
+The following code sample illustrates how in-line form validation is implemented in Angular 2 / 4.
 
 ```html
    <fieldset class="form-group">
@@ -63,30 +63,30 @@ Finally, the completed routine would need to be nested inside the following tag 
 
 ## Multiple Choice
 
-The following code sample demonstrates a multiple choice option. The question is set within the <legend> tag followed by a series of radio buttons and associated labels defining the multiple choice options.
+The following code sample illustrates a multiple choice option. The question is set within the `<legend>` tag followed by a series of radio buttons and associated labels defining the multiple choice options.
 
-This feature has been tested in both Chrome and IE with similiar results. The only difference being that the screen-reader repeats the question before each option the user selects.
+This feature has been tested in both Chrome and IE with similar results. The only difference being that the screen-reader repeats the question before each option the user selects.
 IE only audio-translates the option that the user has selected
 
-
-    <fieldset
-      <legend>The play
-        <cite>Hamlet</cite> was written by:</legend>
-      <input type="radio" id="shakesp" name="hamlet" checked="checked" value="a">
-      <label for="shakesp">William Shakespeare</label>
-      <br />
-      <input type="radio" id="kipling" name="hamlet" value="b">
-      <label for="kipling">Rudyard Kipling</label>
-      <br />
-      <input type="radio" id="gbshaw" name="hamlet" value="c">
-      <label for="gbshaw">George Bernard Shaw</label>
-      <br />
-      <input type="radio" id="hem" name="hamlet" value="d">
-      <label for="hem">Ernest Hemingway</label>
-      <br />
-      <input type="radio" id="dickens" name="hamlet" value="e">
-      <label for="dickens">Charles Dickens</label>
+```html
+    <fieldset>
+       <legend>The play <cite>Hamlet</cite> was written by:</legend>
+       <input type="radio" id="shakesp" name="hamlet" checked="checked" value="a">
+       <label for="shakesp">William Shakespeare</label>
+       <br />
+       <input type="radio" id="kipling" name="hamlet" value="b">
+       <label for="kipling">Rudyard Kipling</label>
+       <br />
+       <input type="radio" id="gbshaw" name="hamlet" value="c">
+       <label for="gbshaw">George Bernard Shaw</label>
+       <br />
+       <input type="radio" id="hem" name="hamlet" value="d">
+       <label for="hem">Ernest Hemingway</label>
+       <br />
+       <input type="radio" id="dickens" name="hamlet" value="e">
+       <label for="dickens">Charles Dickens</label>
     </fieldset>
+```
 
 ## Combo Box
 ```html
@@ -97,4 +97,3 @@ IE only audio-translates the option that the user has selected
     <option>Sandwich Tern</option>
   </select>
 ```
-## Button
