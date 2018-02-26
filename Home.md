@@ -95,6 +95,7 @@ IE only audio-translates the option that the user has selected
 
 ## Combo Box
 ```html
+  <label for="bird-selector">Choose your favourite Bird:</label>
   <select size="1" id="bird-selector" aria-controls="bird-info">
     <option>Black Redstart</option>
     <option>Greenshank</option>
