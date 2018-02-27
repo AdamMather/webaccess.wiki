@@ -93,13 +93,232 @@ IE only audio-translates the option that the user has selected
     </fieldset>
 ```
 
-## Combo Box
+## Check Box
+
 ```html
-  <label for="bird-selector">Choose your favourite Bird:</label>
-  <select size="1" id="bird-selector" aria-controls="bird-info">
-    <option>Black Redstart</option>
-    <option>Greenshank</option>
-    <option>Meadow Pipit</option>
-    <option>Sandwich Tern</option>
-  </select>
+    <fieldset>
+      <legend>Please select every sport you play:</legend>
+      <input type="checkbox" id="cricket" name="sports" value="cricket">
+      <label for="cricket">Cricket</label>
+      <br />
+      <input type="checkbox" id="football" name="sports" value="football">
+      <label for="football">Football</label>
+      <br />
+      <input type="checkbox" id="baseball" name="sports" value="baseball">
+      <label for="baseball">Baseball</label>
+      <br />
+      <input type="checkbox" id="tennis" name="sports" checked="checked" value="tennis">
+      <label for="tennis">Tennis</label>
+      <br />
+      <input type="checkbox" id="basketball" name="sports" value="basketball">
+      <label for="basketball">Basketball</label>
+    </fieldset>
 ```
+
+## Combobox
+
+```html
+    <fieldset>
+      <label for="bird-selector">Choose your favourite Bird:</label>
+      <select size="1" id="bird-selector" aria-controls="bird-info">
+        <option>Black Redstart</option>
+        <option>Greenshank</option>
+        <option>Meadow Pipit</option>
+        <option>Sandwich Tern</option>
+      </select>
+    </fieldset>
+```
+
+## Combobox option group
+
+```html
+    <fieldset>
+      <legend>Please select a group option:</legend>
+      <label for="group-options">group option:</label>
+      <select id="group-options" aria-controls="group-options">
+        <optgroup label="Group 1">
+          <option>Option 1.1</option>
+        </optgroup>
+        <optgroup label="Group 2">
+          <option>Option 2.1</option>
+          <option>Option 2.2</option>
+        </optgroup>
+        <optgroup label="Group 3" disabled>
+          <option>Option 3.1</option>
+          <option>Option 3.2</option>
+          <option>Option 3.3</option>
+        </optgroup>
+      </select>
+    </fieldset>
+```
+
+## Email autocomplete
+
+```html
+    <fieldset>
+      <label for="email">Email</label>
+      <input type="email" placeholder="email@domain.com" list="defaultEmails">
+
+      <datalist id="defaultEmails">
+        <option value="jbond007@mi6.defence.gov.uk">
+          <option value="jbourne@unknown.net">
+            <option value="nfury@shield.org">
+              <option value="tony@starkindustries.com">
+                <option value="hulk@grrrrrrrr.arg">
+      </datalist>
+    </fieldset>
+```
+
+## File selector
+
+```html
+    <fieldset>
+      <label for="myFile">File</label>
+      <input id="myFile" name="myFile" type="file">
+    </fieldset>
+```
+
+## Image 
+
+```html
+    <fieldset>
+      <label for="image">Image</label>
+      <input id="image" type="image" alt="Login" src="https://raw.githubusercontent.com/mdn/learning-area/master/html/forms/image-type-example/login.png">
+    </fieldset>
+```
+
+## Range slider
+
+```html
+    <fieldset>
+      <label for="range">Range</label>
+      <input id="range" type="range" max="10" min="0" step="2">
+    </fieldset>
+```
+
+## Range slider
+
+```html
+  <fieldset>
+     <label for="metre"> Heat the oven to:</label>
+     <meter id="metre" low="250" high="450" min="200" max="500" value="350">350 degrees</meter>
+  </fieldset>
+```
+
+## Progress slider
+
+```html
+  <fieldset>
+     <label for="progress">Progress bar:</label>
+     <progress id="progress" value="70" max="100">70%</progress>
+  </fieldset>
+```
+
+## Colour picker
+
+```html
+    <fieldset>
+      <label for="colour">Colour</label>
+      <input id="colour" type="color" value="#ff0000">
+    </fieldset>
+```
+
+## Date picker
+
+```html
+    <fieldset>
+      <label for="date">Date</label>
+      <input id="date" type="date">
+    </fieldset>
+```
+
+## Date and Time selector
+
+```html
+    <fieldset>
+      <label for="datetime">Date & Time</label>
+      <input id="datetime" type="datetime-local">
+    </fieldset>
+```
+
+## Month selector
+
+```html
+    <fieldset>
+      <label for="month">Month</label>
+      <input id="month" type="month">
+    </fieldset>
+```
+
+## Week selector
+
+```html
+    <fieldset>
+      <label for="week">Week: </label>
+      <input type="week" id="week">
+    </fieldset>
+```
+
+## Time selector
+
+```html
+    <fieldset>
+      <label for="startTime">Start time: </label>
+      <input type="time" id="startTime">
+    </fieldset>
+```
+
+## Number selector
+
+```html
+    <fieldset>
+      <label for="number">Number</label>
+      <input id="number" type="number" value="42">
+    </fieldset>
+```
+
+## Password input
+
+```html
+    <fieldset>
+      <label for="userPassword">Password</label>
+      <input id="userPassword" type="password">
+    </fieldset>
+```
+
+## Numeric PIN input
+
+```html
+    <fieldset>
+      <label for="pin">PIN</label>
+      <input id="pin" type="password" id="pin" type="password" inputmode="numeric" minlength="4" maxlength="8" size="8">
+    </fieldset>
+```
+
+## Search input
+
+```html
+    <fieldset>
+      <input type="search" id="mySearch" name="q" placeholder="Search the site...">
+      <button>Search</button>
+    </fieldset>
+```
+
+## Telephone input
+
+```html
+    <fieldset>
+      <label for="telNo">Enter a telephone number (in the form xxx-xxx-xxxx): </label>
+      <input id="telNo" name="telNo" type="tel" placeholder="123-4567-8901" required pattern="[0-9]{3}-[0-9]{4}-[0-9]{4}">
+    </fieldset>
+```
+
+## URL input
+
+```html
+    <fieldset>
+      <label for="url">url: </label>
+      <input type="url" id="url">
+    </fieldset>
+```
+
